@@ -1,6 +1,6 @@
 # Notes
 
-## Zsh 使用前必要配置
+## Zsh 使用配置
 
 [Zsh + Starship](./notes/Zsh+Starship国内网络环境配置.md)
 
@@ -11,3 +11,7 @@
 [EasyTier 服务端+客户端配置](./notes/easytier.md)
 
 [frps + frpc配置](./notes/frps.md)
+
+## 校园网反-反代理检测
+
+[校园网反-反代理检测](./notes/校园网反-反代理检测.md)
