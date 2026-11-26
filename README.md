@@ -8,6 +8,8 @@
 
 ## 组网、穿透
 
+[飞牛配置caddy](./notes/fnos-caddy.md)
+
 [EasyTier 服务端+客户端配置](./notes/easytier.md)
 
 [frps + frpc配置](./notes/frps.md)
