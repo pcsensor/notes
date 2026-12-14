@@ -220,7 +220,7 @@ format = "[$user]($style)"
 [hostname]
 ssh_only = false
 ssh_symbol = " "
-style = "bold green"
+style = "bold #c678dd"
 format = "[@$hostname]($style) "
 trim_at = "."
 
