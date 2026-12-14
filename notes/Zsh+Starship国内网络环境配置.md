@@ -200,14 +200,38 @@ EOF
 **首选**
 
 ```toml
-# 取消命令行之间的额外空行（回车本身已换行，无需再插入空行）
+# 取消命令行之间的额外空行
 add_newline = false
 
-# 提示信息与命令输入显示在同一行：禁用默认的换行模块
-format = "$all"
+# 用户名@主机名 目录 其他模块
+format = "$username$hostname$directory$all"
 
 [line_break]
 disabled = true
+
+# 始终显示用户名
+[username]
+show_always = true
+style_user = "bold green"
+style_root = "bold red"
+format = "[$user]($style)"
+
+# 始终显示主机名
+[hostname]
+ssh_only = false
+ssh_symbol = " "
+style = "bold green"
+format = "[@$hostname]($style) "
+trim_at = "."
+
+# 显示完整目录路径，Home 目录缩写为 ~
+[directory]
+style = "bold cyan"
+format = "[$path]($style)[$read_only]($read_only_style) "
+truncation_length = 0
+truncate_to_repo = false
+home_symbol = "~"
+read_only = " 󰌾"
 
 [aws]
 symbol = "  "
@@ -229,9 +253,6 @@ symbol = " "
 
 [dart]
 symbol = " "
-
-[directory]
-read_only = " 󰌾"
 
 [docker_context]
 symbol = " "
@@ -268,9 +289,6 @@ symbol = " "
 
 [hg_branch]
 symbol = " "
-
-[hostname]
-ssh_symbol = " "
 
 [java]
 symbol = " "
