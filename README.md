@@ -1,5 +1,9 @@
 # Notes
 
+## BSP、Linux 内核与驱动开发、芯片原厂底层软件开发
+
+[学习内容/路线(./notes/bsp-linux.md)
+
 ## Zsh 使用配置
 
 [Zsh + Starship](./notes/Zsh+Starship国内网络环境配置.md)
